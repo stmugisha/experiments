@@ -1,0 +1,19 @@
+[project]
+name = "experiments"
+version = "0.1.0"
+description = "Transformer addition"
+readme = "README.md"
+authors = [
+    { name = "stmugisha", email = "mstevejean@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.2,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "numpy",
+]
